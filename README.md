@@ -6,7 +6,7 @@
 
 This repository holds the analysis code for a study that turns millions of GNSS radio-occultation soundings into calibrated, real-time probabilities of sporadic-E (Es) over South America, and checks them against ground ionosondes.
 
-> **Status:** paper submitted. This repository holds the processed dataset, all analysis code, the key evaluation outputs and the trained persistence nowcast used in the paper. It is archived on Zenodo: [doi:10.5281/zenodo.24834886](https://doi.org/10.5281/zenodo.24834886) (all versions; v1.1.0 is [10.5281/zenodo.24834887](https://doi.org/10.5281/zenodo.24834887)).
+> **Status:** manuscript in preparation (co-author review). This repository holds the processed dataset, all analysis code, the key evaluation outputs and the trained persistence nowcast used in the paper. It is archived on Zenodo: [doi:10.5281/zenodo.24834886](https://doi.org/10.5281/zenodo.24834886) (all versions; v1.1.0 is [10.5281/zenodo.24834887](https://doi.org/10.5281/zenodo.24834887)).
 
 ---
 
