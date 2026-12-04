@@ -134,7 +134,7 @@ HWM14 is built from Fortran (`gfortran -c hwm14/hwm14.f90 hwm14/driver.f90`, the
 
 ## Citing this code
 
-Use the **"Cite this repository"** button in the GitHub sidebar (generated from [`CITATION.cff`](CITATION.cff)) for APA and BibTeX. Please also cite Stolle et al. (2024). A citation for the paper will be added when it is published.
+Use the **"Cite this repository"** button in the GitHub sidebar (generated from [`CITATION.cff`](CITATION.cff)) for APA and BibTeX. A citation for the paper will be added when it is published.
 
 ## License
 
