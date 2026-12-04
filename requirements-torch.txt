@@ -1,0 +1,5 @@
+# Separate environment for the TCN baseline only (Python 3.12): tcn_baseline.py
+torch==2.2.2
+numpy==1.26.4
+pandas==3.0.6
+scikit-learn==1.9.1

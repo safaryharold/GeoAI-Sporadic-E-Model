@@ -1,0 +1,11 @@
+2026-11-18 08:40:29,303 | INFO | Loading data...
+2026-11-18 08:41:08,723 | INFO | full_geo seed=42 fold=0 auc=0.904
+2026-11-18 08:41:37,437 | INFO | full_geo seed=42 fold=1 auc=0.894
+2026-11-18 08:42:05,590 | INFO | full_geo seed=42 fold=2 auc=0.910
+2026-11-18 08:42:32,159 | INFO | full_geo seed=42 fold=3 auc=0.897
+2026-11-18 08:43:00,674 | INFO | full_geo seed=42 fold=4 auc=0.910
+2026-11-18 08:43:34,408 | INFO | full_geo seed=123 fold=0 auc=0.907
+2026-11-18 08:44:03,606 | INFO | full_geo seed=123 fold=1 auc=0.905
+2026-11-18 08:44:29,301 | INFO | full_geo seed=123 fold=2 auc=0.911
+2026-11-18 08:45:00,132 | INFO | full_geo seed=123 fold=3 auc=0.896
+2026-11-18 08:45:23,027 | INFO | full_geo seed=123 fold=4 auc=0.896

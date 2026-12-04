@@ -5,8 +5,8 @@ title: "GeoAI-Sporadic-E-Model: nowcasting sporadic-E over South America from GN
 authors:
   - family-names: Safary
     given-names: Harold L.
-version: 1.0.0
-date-released: 2026-11-24
+version: 1.1.0
+date-released: 2026-12-04
 license: MIT
 repository-code: "https://github.com/safaryharold/GeoAI-Sporadic-E-Model"
 url: "https://github.com/safaryharold/GeoAI-Sporadic-E-Model"

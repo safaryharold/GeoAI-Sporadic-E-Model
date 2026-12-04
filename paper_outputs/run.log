@@ -1,0 +1,63 @@
+2026-11-05 22:26:50,763 | INFO | Loading ./combined_data.csv ...
+2026-11-05 22:26:56,439 | INFO | Features (28): ['lat', 'lon', 'alt', 'S4', 'bz', 'speed', 'proton_density', 'electric_field', 'symh', 'sunspot', 'f10', 'proton_flux_1_mev', 'proton_flux_2_mev', 'proton_flux_4_mev', 'proton_flux_10_mev', 'proton_flux_30_mev', 'proton_flux_60_mev', 'sin_lt', 'cos_lt', 'sin_month', 'cos_month', 'sin_doy', 'cos_doy', 'bz_missing', 'speed_missing', 'proton_density_missing', 'electric_field_missing', 'symh_missing']
+2026-11-05 22:27:20,099 | INFO | seed=42 fold=0 train=682255 (buffered from 975190) test=299053
+2026-11-05 22:27:29,500 | INFO |   logreg auc=0.745 (cal) brier=0.1233
+2026-11-05 22:29:15,649 | INFO |   rf auc=0.900 (cal) brier=0.0866
+2026-11-05 22:29:50,884 | INFO |   hgb auc=0.901 (cal) brier=0.0860
+2026-11-05 22:30:14,731 | INFO |   xgb auc=0.902 (cal) brier=0.0857
+2026-11-05 22:30:36,714 | INFO | seed=42 fold=1 train=760484 (buffered from 1005543) test=268700
+2026-11-05 22:30:49,468 | INFO |   logreg auc=0.744 (cal) brier=0.1370
+2026-11-05 22:33:43,891 | INFO |   rf auc=0.893 (cal) brier=0.0967
+2026-11-05 22:34:16,510 | INFO |   hgb auc=0.892 (cal) brier=0.0961
+2026-11-05 22:34:37,761 | INFO |   xgb auc=0.892 (cal) brier=0.0962
+2026-11-05 22:34:57,068 | INFO | seed=42 fold=2 train=757881 (buffered from 1037331) test=236912
+2026-11-05 22:35:09,309 | INFO |   logreg auc=0.770 (cal) brier=0.1317
+2026-11-05 22:37:50,063 | INFO |   rf auc=0.907 (cal) brier=0.0914
+2026-11-05 22:38:22,506 | INFO |   hgb auc=0.908 (cal) brier=0.0906
+2026-11-05 22:38:45,218 | INFO |   xgb auc=0.908 (cal) brier=0.0904
+2026-11-05 22:38:59,287 | INFO | seed=42 fold=3 train=891129 (buffered from 1080138) test=194105
+2026-11-05 22:39:11,175 | INFO |   logreg auc=0.750 (cal) brier=0.1458
+2026-11-05 22:42:21,472 | INFO |   rf auc=0.891 (cal) brier=0.1044
+2026-11-05 22:42:54,072 | INFO |   hgb auc=0.893 (cal) brier=0.1020
+2026-11-05 22:43:23,887 | INFO |   xgb auc=0.893 (cal) brier=0.1017
+2026-11-05 22:43:39,904 | INFO | seed=42 fold=4 train=798395 (buffered from 998770) test=275473
+2026-11-05 22:43:50,491 | INFO |   logreg auc=0.762 (cal) brier=0.1183
+2026-11-05 22:46:28,898 | INFO |   rf auc=0.906 (cal) brier=0.0806
+2026-11-05 22:47:01,495 | INFO |   hgb auc=0.907 (cal) brier=0.0801
+2026-11-05 22:47:42,697 | INFO |   xgb auc=0.907 (cal) brier=0.0801
+2026-11-05 22:48:02,670 | INFO | seed=123 fold=0 train=768147 (buffered from 1004218) test=270025
+2026-11-05 22:48:14,854 | INFO |   logreg auc=0.763 (cal) brier=0.1269
+2026-11-05 22:50:46,266 | INFO |   rf auc=0.903 (cal) brier=0.0870
+2026-11-05 22:51:14,672 | INFO |   hgb auc=0.905 (cal) brier=0.0863
+2026-11-05 22:51:35,093 | INFO |   xgb auc=0.906 (cal) brier=0.0860
+2026-11-05 22:51:56,480 | INFO | seed=123 fold=1 train=627893 (buffered from 899479) test=374764
+2026-11-05 22:52:05,956 | INFO |   logreg auc=0.745 (cal) brier=0.1233
+2026-11-05 22:54:16,962 | INFO |   rf auc=0.900 (cal) brier=0.0879
+2026-11-05 22:54:40,378 | INFO |   hgb auc=0.901 (cal) brier=0.0868
+2026-11-05 22:54:59,162 | INFO |   xgb auc=0.903 (cal) brier=0.0862
+2026-11-05 22:55:13,402 | INFO | seed=123 fold=2 train=843006 (buffered from 1051340) test=222903
+2026-11-05 22:55:25,543 | INFO |   logreg auc=0.763 (cal) brier=0.1302
+2026-11-05 22:57:48,920 | INFO |   rf auc=0.904 (cal) brier=0.0919
+2026-11-05 22:58:21,614 | INFO |   hgb auc=0.908 (cal) brier=0.0889
+2026-11-05 22:58:45,198 | INFO |   xgb auc=0.909 (cal) brier=0.0883
+2026-11-05 22:59:06,227 | INFO | seed=123 fold=3 train=771003 (buffered from 1038630) test=235613
+2026-11-05 22:59:18,367 | INFO |   logreg auc=0.743 (cal) brier=0.1344
+2026-11-05 23:01:24,312 | INFO |   rf auc=0.895 (cal) brier=0.0920
+2026-11-05 23:01:53,771 | INFO |   hgb auc=0.895 (cal) brier=0.0920
+2026-11-05 23:02:22,506 | INFO |   xgb auc=0.894 (cal) brier=0.0922
+2026-11-05 23:02:32,408 | INFO | seed=123 fold=4 train=960874 (buffered from 1103305) test=170938
+2026-11-05 23:02:49,350 | INFO |   logreg auc=0.738 (cal) brier=0.1450
+2026-11-05 23:05:27,308 | INFO |   rf auc=0.892 (cal) brier=0.1030
+2026-11-05 23:05:57,205 | INFO |   hgb auc=0.892 (cal) brier=0.1019
+2026-11-05 23:06:20,118 | INFO |   xgb auc=0.893 (cal) brier=0.1012
+2026-11-05 23:06:21,903 | INFO | POOLED logreg: {'roc_auc': 0.7494, 'pr_auc': 0.461, 'brier': 0.1302, 'logloss': 0.4191, 'ece': 0.0054}
+2026-11-05 23:06:23,314 | INFO | POOLED rf: {'roc_auc': 0.8992, 'pr_auc': 0.7262, 'brier': 0.0911, 'logloss': 0.2963, 'ece': 0.007}
+2026-11-05 23:06:24,731 | INFO | POOLED hgb: {'roc_auc': 0.9003, 'pr_auc': 0.7352, 'brier': 0.0901, 'logloss': 0.2928, 'ece': 0.0035}
+2026-11-05 23:06:26,132 | INFO | POOLED xgb: {'roc_auc': 0.901, 'pr_auc': 0.7365, 'brier': 0.0898, 'logloss': 0.292, 'ece': 0.0034}
+2026-11-05 23:06:44,493 | INFO | Best model: xgb
+2026-11-05 23:06:44,556 | INFO | min_recall thr=0.113 -> P=0.422 R=0.898 F1=0.574 (TN=1438159 FP=612247 FN=50716 TP=447364)
+2026-11-05 23:06:44,615 | INFO | min_cost thr=0.163 -> P=0.475 R=0.850 F1=0.610 (TN=1583146 FP=467260 FN=74490 TP=423590)
+2026-11-05 23:06:48,327 | INFO | Computing SHAP for xgb ...
+2026-11-05 23:08:20,054 | INFO | Training final xgb on all data ...
+2026-11-05 23:08:37,887 | INFO | Saved final_model.pkl
+2026-11-05 23:08:37,887 | INFO | DONE. Outputs in ./paper_outputs
