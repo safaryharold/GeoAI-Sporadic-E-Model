@@ -8,6 +8,7 @@ authors:
 version: 1.1.0
 date-released: 2026-12-04
 license: MIT
+doi: 10.5281/zenodo.24834886
 repository-code: "https://github.com/safaryharold/GeoAI-Sporadic-E-Model"
 url: "https://github.com/safaryharold/GeoAI-Sporadic-E-Model"
 keywords:
