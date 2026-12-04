@@ -1,5 +1,5 @@
 cff-version: 1.2.0
-message: "If you use this code, please cite it as below, and please also cite Stolle et al. (2024)."
+message: "If you use this code or data, please cite it as below."
 type: software
 title: "GeoAI-Sporadic-E-Model: nowcasting sporadic-E over South America from GNSS radio occultation"
 authors:
