@@ -1,0 +1,23 @@
+2026-11-22 21:37:16,057 computing refined persistence features ...
+2026-11-22 21:37:16,313 refined persistence: day 0/8150
+2026-11-22 21:37:21,324 refined persistence: day 1000/8150
+2026-11-22 21:37:32,678 refined persistence: day 2000/8150
+2026-11-22 21:37:59,267 refined persistence: day 3000/8150
+2026-11-22 21:38:19,669 refined persistence: day 4000/8150
+2026-11-22 21:38:38,527 refined persistence: day 5000/8150
+2026-11-22 21:38:50,364 refined persistence: day 6000/8150
+2026-11-22 21:39:42,294 refined persistence: day 7000/8150
+2026-11-22 21:43:24,397 refined persistence: day 8000/8150
+2026-11-22 21:44:21,295 DEV V0_previous                    n=43 AUC=0.7672
+2026-11-22 21:44:43,122 DEV V1_multiradius                 n=67 AUC=0.7803
+2026-11-22 21:45:03,606 DEV V2_kernel                      n=49 AUC=0.7765
+2026-11-22 21:45:19,338 DEV V3_multiday                    n=51 AUC=0.7684
+2026-11-22 21:45:41,970 DEV V4_all                         n=85 AUC=0.7814
+2026-11-22 21:46:04,587 DEV V6_all_plus_iono(exploratory)  n=90 AUC=0.7830
+2026-11-22 21:46:04,587 best feature variant on DEV: V1_multiradius
+2026-11-22 21:46:22,213 DEV V1_multiradius {} AUC=0.7803
+2026-11-22 21:46:47,930 DEV V1_multiradius {'max_depth': 8} AUC=0.7777
+2026-11-22 21:47:19,450 DEV V1_multiradius {'n_estimators': 800, 'learning_rate': 0.03} AUC=0.7814
+2026-11-22 21:48:03,237 DEV V1_multiradius {'max_depth': 8, 'n_estimators': 800, 'learning_rate': 0.03, 'min_child_weight': 20} AUC=0.7818
+2026-11-22 21:48:03,237 selected: V1_multiradius with {}
+2026-11-22 21:52:16,158 TEST {"drivers": 0.7468, "previous_all_honest": 0.771, "refined": 0.7836, "refined_plus_iono(exploratory)": 0.7867}

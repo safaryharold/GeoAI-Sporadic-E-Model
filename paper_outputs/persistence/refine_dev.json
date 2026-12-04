@@ -1,0 +1,38 @@
+{
+  "dev_variants": {
+    "V0_previous": {
+      "n_feat": 43,
+      "auc": 0.767199375468647
+    },
+    "V1_multiradius": {
+      "n_feat": 67,
+      "auc": 0.7803447153757249
+    },
+    "V2_kernel": {
+      "n_feat": 49,
+      "auc": 0.7765146286380732
+    },
+    "V3_multiday": {
+      "n_feat": 51,
+      "auc": 0.768437715078138
+    },
+    "V4_all": {
+      "n_feat": 85,
+      "auc": 0.7814405699940854
+    },
+    "V6_all_plus_iono(exploratory)": {
+      "n_feat": 90,
+      "auc": 0.7829959934413797
+    }
+  },
+  "dev_hyperparams": {
+    "{}": 0.7803447153757249,
+    "{\"max_depth\": 8}": 0.7776632766646536,
+    "{\"n_estimators\": 800, \"learning_rate\": 0.03}": 0.7814014536535094,
+    "{\"max_depth\": 8, \"n_estimators\": 800, \"learning_rate\": 0.03, \"min_child_weight\": 20}": 0.7817972759406246
+  },
+  "selected": {
+    "features": "V1_multiradius",
+    "params": {}
+  }
+}

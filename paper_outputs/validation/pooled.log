@@ -1,0 +1,46 @@
+Parsing ionosonde files...
+soundings: 28197 Es rate: 0.281
+Loading OOF predictions...
+OOF 2023 rows: 2548486
+BLJ03: 5026 soundings, 55884 RO profiles within 500 km
+SAA0K: 5076 soundings, 62810 RO profiles within 500 km
+FZA0M: 3875 soundings, 57440 RO profiles within 500 km
+BVJ03: 3142 soundings, 58006 RO profiles within 500 km
+CGK21: 3264 soundings, 64802 RO profiles within 500 km
+CAJ2M: 5513 soundings, 74636 RO profiles within 500 km
+SMK29: 2301 soundings, 59652 RO profiles within 500 km
+matched soundings with >= 3 RO profiles: 17995 (63.8% of 28197)
+{
+  "n_soundings": 17995,
+  "es_rate_iono": 0.2872464573492637,
+  "roc_auc": 0.7140776556687713,
+  "pr_auc": 0.4917207880532027,
+  "base_rate_pr": 0.2872464573492637,
+  "thr_011": {
+    "threshold": 0.11,
+    "POD": 0.7438576126910428,
+    "FAR": 0.5899541431161353,
+    "bias": 1.8140839620816405,
+    "CSI": 0.3593122138117933,
+    "n_pos": 5169,
+    "n_pred_pos": 9377
+  },
+  "thr_016": {
+    "threshold": 0.16,
+    "POD": 0.6299090733217256,
+    "FAR": 0.5535444947209653,
+    "bias": 1.4109112013929193,
+    "CSI": 0.35368238105583316,
+    "n_pos": 5169,
+    "n_pred_pos": 7293
+  }
+}
+station               name    n  es_rate  roc_auc      POD      FAR  pred_rate
+  BLJ03              Belem 2796 0.216023 0.712317 0.579470 0.651394   0.359084
+  BVJ03          Boa Vista 2246 0.365984 0.751068 0.599757 0.418632   0.377560
+  CAJ2M Cachoeira Paulista 3301 0.377158 0.727006 0.681124 0.452550   0.469252
+  CGK21       Campo Grande 1882 0.345909 0.728914 0.643625 0.469620   0.419766
+  FZA0M          Fortaleza 2795 0.291950 0.709151 0.649510 0.543103   0.415027
+  SAA0K           Sao Luis 3276 0.138584 0.707528 0.636564 0.767871   0.380037
+  SMK29        Santa Maria 1699 0.339612 0.668491 0.566724 0.530846   0.410241
+DONE

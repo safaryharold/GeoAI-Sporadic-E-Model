@@ -1,0 +1,103 @@
+{
+  "protocol": "Do physically motivated lower-atmosphere drivers add information?\n\nCandidate blocks (all available in real time, no RO detector output):\n  LUNAR  lunar semidiurnal tidal phase, sin/cos(2 * 2pi * LLT / 24) with\n         lunar local time LLT = solar local time - lunar age * 24 / 29.53,\n         plus the fortnightly phase sin/cos(2 * 2pi * age / 29.53).\n         (Lunar tidal modulation of Es is documented, e.g. Haldoupis & Pancheva.)\n  QBO    NOAA PSL 30 hPa equatorial zonal wind index, previous month's value\n         (published with about one month delay) and its 3-month change.\n  HWM    HWM14 quiet-time neutral wind at 110 km and vertical wind shears at\n         105, 115 and 125 km (hwm_features.py), the wind-shear-theory inputs.\n         Added to the protocol after the first three dev numbers had been\n         logged (drivers, nowcast, drivers+lunar), before any other result.\n\nPre-declared protocol (written before any result was seen):\n  1. DEV: train < 2022, evaluate 2022. Compare\n       drivers vs drivers + block            (single seed)\n       nowcast vs nowcast + block            (5-seed average, as in the paper)\n     A block is ADOPTED into the nowcast only if nowcast + block improves dev\n     ROC-AUC by more than 0.002; if several qualify, the best is taken.\n  2. TEST: train < 2023, evaluate 2023-2024 once, for every variant (reported\n     whatever the dev decision), with day-block bootstrap CIs of the\n     difference versus the corresponding base model.\nOutputs: paper_outputs/physics_drivers/results.json, run.log\n",
+  "threshold": 0.002,
+  "dev": {
+    "auc": {
+      "drivers": 0.7383520750423249,
+      "nowcast": 0.7823624036327101,
+      "drivers+lunar": 0.7385139143103889,
+      "nowcast+lunar": 0.7823457025990619,
+      "drivers+qbo": 0.7349155138668106,
+      "nowcast+qbo": 0.7817266898710895,
+      "drivers+hwm": 0.7403903583295264,
+      "nowcast+hwm": 0.7831046756185923,
+      "drivers+all_physics": 0.7373478798355354,
+      "nowcast+all_physics": 0.7825094066206244
+    },
+    "nowcast_gain": {
+      "lunar": -1.67010336482587e-05,
+      "qbo": -0.0006357137616206376,
+      "hwm": 0.0007422719858821702,
+      "all_physics": 0.0001470029879142576
+    },
+    "drivers_gain": {
+      "lunar": 0.0001618392680640124,
+      "qbo": -0.0034365611755142744,
+      "hwm": 0.002038283287201459,
+      "all_physics": -0.0010041952067895155
+    },
+    "adopted": null
+  },
+  "test": {
+    "auc": {
+      "drivers": 0.7468360743437392,
+      "nowcast": 0.7854660758558049,
+      "drivers+lunar": 0.745578836413931,
+      "nowcast+lunar": 0.7857314945767521,
+      "drivers+qbo": 0.7424408413766435,
+      "nowcast+qbo": 0.7847648833629242,
+      "drivers+hwm": 0.7481224733213845,
+      "nowcast+hwm": 0.7863697126527912,
+      "drivers+all_physics": 0.7475563995537992,
+      "nowcast+all_physics": 0.7860837936666485
+    },
+    "diff_ci95": {
+      "drivers+lunar": {
+        "diff": -0.0012572379298082526,
+        "ci95": [
+          -0.0026301631109987623,
+          -0.00018189547463457416
+        ]
+      },
+      "nowcast+lunar": {
+        "diff": 0.0002654187209472081,
+        "ci95": [
+          -5.234378397912798e-05,
+          0.0005850463939251818
+        ]
+      },
+      "drivers+qbo": {
+        "diff": -0.0043952329670957635,
+        "ci95": [
+          -0.005583926639727147,
+          -0.003253533961906382
+        ]
+      },
+      "nowcast+qbo": {
+        "diff": -0.0007011924928806978,
+        "ci95": [
+          -0.0010606300315594646,
+          -0.000267733606747969
+        ]
+      },
+      "drivers+hwm": {
+        "diff": 0.0012863989776452645,
+        "ci95": [
+          0.0004164164547312332,
+          0.002271623170989296
+        ]
+      },
+      "nowcast+hwm": {
+        "diff": 0.0009036367969863512,
+        "ci95": [
+          0.0005486731417628649,
+          0.0012983315990598293
+        ]
+      },
+      "drivers+all_physics": {
+        "diff": 0.0007203252100599356,
+        "ci95": [
+          -0.0009168313090831603,
+          0.0025772016811684874
+        ]
+      },
+      "nowcast+all_physics": {
+        "diff": 0.0006177178108436321,
+        "ci95": [
+          0.00017913803433353972,
+          0.0011138858340370042
+        ]
+      }
+    }
+  }
+}
